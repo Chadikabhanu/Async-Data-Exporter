@@ -19,5 +19,5 @@ A highly scalable, containerized asynchronous data export service built with Nod
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/your-username/async-data-exporter.git](https://github.com/your-username/async-data-exporter.git)
+   git clone [https://github.com/Chadikabhanu/Async-Data-Exporter.git](https://github.com/Chadikabhanu/Async-Data-Exporter.git)
    cd async-data-exporter
