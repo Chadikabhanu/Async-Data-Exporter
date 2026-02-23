@@ -1,0 +1,6 @@
+node_modules/
+.env
+pgdata/
+exports/
+*.csv
+.DS_Store
